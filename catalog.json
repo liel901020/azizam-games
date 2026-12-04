@@ -5,9 +5,9 @@
       "id": "rfid",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_cover.png",
       "name": "Run From Idan Dushy",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "exe": "RunFromIdanDushy.exe",
-      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.0.3/rfid-1.0.3.zip",
+      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.0.4/rfid-1.0.4.zip",
       "size": 1563038257,
       "date": "2026-12-04",
       "notes": "- Brand new hallways and expanded map areas\n- Reworked escape system for a more intense experience\n- New intro cutscene at the start of the game\n- New loading screen\n- Redesigned main menu",
@@ -15,6 +15,11 @@
       "tagline": "Don\u0027t let him find you...",
       "studio": "Azizam Studio",
       "history": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-04",
+          "notes": "- Brand new hallways and expanded map areas\n- Reworked escape system for a more intense experience\n- New intro cutscene at the start of the game\n- New loading screen\n- Redesigned main menu"
+        },
         {
           "version": "1.0.3",
           "date": "2026-12-04",
