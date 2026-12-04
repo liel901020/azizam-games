@@ -52,10 +52,7 @@
       "tagline": "Coming Soon...",
       "studio": "Azizam Studio",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_cover.png",
-      "logo": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_logo.png",
-      "soon": true,
-      "price": 400,
-      "currency": "usd"
+      "logo": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_logo.png"
     }
   ],
   "launcher": {
