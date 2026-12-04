@@ -41,6 +41,18 @@
           "notes": ""
         }
       ]
+    },
+    {
+      "id": "runfromidandushychapter2dushyplayplace",
+      "banner": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_banner.png",
+      "name": "Run From Idan Dushy:Chapter 2 - Dushy Playplace",
+      "soon": true,
+      "price": 400,
+      "currency": "usd",
+      "notes": "",
+      "description": "",
+      "tagline": "Coming Soon...",
+      "studio": "Azizam Studio"
     }
   ],
   "launcher": {
