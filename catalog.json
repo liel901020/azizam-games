@@ -59,13 +59,28 @@
       "name": "Run From Idan Dushy:Chapter 2 - Dushy Playplace",
       "notes": "",
       "description": "",
-      "tagline": "Coming Soon...",
+      "tagline": "The Playplace is closed. He is not",
       "studio": "Azizam Studio",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_cover.png",
       "logo": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/runfromidandushychapter2dushyplayplace_logo.png",
       "soon": true,
       "price": 400,
-      "currency": "usd"
+      "currency": "usd",
+      "version": "1.0.0",
+      "exe": "RunFromIdanDushy.exe",
+      "size": 1563349736,
+      "date": "2026-12-04",
+      "paid": {
+        "repo": "liel901020/azizam-games-paid",
+        "asset": 833519272
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "notes": ""
+        }
+      ]
     }
   ],
   "launcher": {
