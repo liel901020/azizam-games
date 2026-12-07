@@ -5,16 +5,21 @@
       "id": "rfid",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_cover.png",
       "name": "Run From Idan Dushy",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "exe": "RunFromIdanDushy.exe",
-      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.1.5/rfid-1.1.5.zip",
-      "size": 1591053654,
+      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.1.6/rfid-1.1.6.zip",
+      "size": 1591054540,
       "date": "2026-12-07",
       "notes": "- Fixed bug",
       "description": "30 years after the happy ads, the Dushy Apartments are dark and empty - except for the landlord.\n\nSearch the hallways for the key and the exit code, hide in wardrobes, close doors behind you and run when Idan Dushy finds you. If he grabs you, fight to break free.",
       "tagline": "Don\u0027t let him find you...",
       "studio": "Azizam Studio",
       "history": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-07",
+          "notes": "- Fixed bug"
+        },
         {
           "version": "1.1.5",
           "date": "2026-12-07",
