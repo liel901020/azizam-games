@@ -5,9 +5,9 @@
       "id": "rfid",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_cover.png",
       "name": "Run From Idan Dushy",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "exe": "RunFromIdanDushy.exe",
-      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.1.7/rfid-1.1.7.zip",
+      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.1.8/rfid-1.1.8.zip",
       "size": 1591054590,
       "date": "2026-12-08",
       "notes": "- Fixed bug",
@@ -15,6 +15,11 @@
       "tagline": "Don\u0027t let him find you...",
       "studio": "Azizam Studio",
       "history": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-08",
+          "notes": ""
+        },
         {
           "version": "1.1.7",
           "date": "2026-12-08",
