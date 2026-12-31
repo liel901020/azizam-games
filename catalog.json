@@ -4,17 +4,22 @@
     {
       "id": "rfid",
       "cover": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_cover.png",
-      "name": "Run From Idan Dushy",
-      "version": "1.2.2",
-      "exe": "RunFromIdanDushy.exe",
-      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.2.2/rfid-1.2.2.zip",
-      "size": 1591054590,
-      "date": "2026-12-19",
+      "name": "Three Senses",
+      "version": "1.2.3",
+      "exe": "Three Senses.exe",
+      "url": "https://github.com/liel901020/azizam-games/releases/download/rfid-v1.2.3/rfid-1.2.3.zip",
+      "size": 950227037,
+      "date": "2027-01-01",
       "notes": "- Fixed bug",
       "description": "30 years after the happy ads, the Dushy Apartments are dark and empty - except for the landlord.\n\nSearch the hallways for the key and the exit code, hide in wardrobes, close doors behind you and run when Idan Dushy finds you. If he grabs you, fight to break free.",
-      "tagline": "Don\u0027t let him find you...",
+      "tagline": "Escape together",
       "studio": "Azizam Studio",
       "history": [
+        {
+          "version": "1.2.3",
+          "date": "2027-01-01",
+          "notes": ""
+        },
         {
           "version": "1.2.2",
           "date": "2026-12-19",
@@ -109,14 +114,10 @@
           "version": "1.0.1",
           "date": "2026-12-04",
           "notes": ""
-        },
-        {
-          "version": "1.0.0",
-          "date": "2026-12-04",
-          "notes": ""
         }
       ],
-      "banner": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_banner.jpg"
+      "banner": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_banner.jpg",
+      "logo": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/rfid_logo.png"
     },
     {
       "id": "runfromidandushychapter2dushyplayplace",
