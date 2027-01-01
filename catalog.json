@@ -152,16 +152,21 @@
       "id": "threesenses",
       "logo": "https://raw.githubusercontent.com/liel901020/azizam-games/main/images/threesenses_logo.png",
       "name": "Three Senses",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "exe": "Three Senses.exe",
-      "size": 950227037,
+      "size": 1359479781,
       "date": "2027-01-01",
-      "url": "https://github.com/liel901020/azizam-games/releases/download/threesenses-v1.0.1/threesenses-1.0.1.zip",
+      "url": "https://github.com/liel901020/azizam-games/releases/download/threesenses-v1.0.2/threesenses-1.0.2.zip",
       "notes": "",
       "description": "",
       "tagline": "Escape together",
       "studio": "Azizam Studio",
       "history": [
+        {
+          "version": "1.0.2",
+          "date": "2027-01-01",
+          "notes": ""
+        },
         {
           "version": "1.0.1",
           "date": "2027-01-01",
